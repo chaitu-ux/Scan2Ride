@@ -1,0 +1,218 @@
+/* html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden;
+} */
+
+/*===============left side bar(small)========*/
+
+.left1{
+     height: 100vh;
+    width: 6%;
+    border: 2px solid black;
+    flex-direction: row;
+    background-color: #ff8100;
+}
+.nav2{
+    height: 100%;
+    background-color: #FFDC52;
+}
+
+.nav2-sub1:hover{
+     background-color:  #ff8100; 
+     border-radius: 50px;
+}
+.nav2-sub2:hover{
+     background-color:  #ff8100; 
+     border-radius: 50px;
+}
+.nav2-sub3:hover{
+     background-color:  #ff8100; 
+     border-radius: 50px;
+}
+.nav2-sub1 i{
+    padding-left: 25%;
+    color: #1C1127;
+    padding-top: 20%;
+}
+.nav2-sub2 i{
+    padding-left: 30%;
+    color: #1C1127;
+    padding-top: 20%;
+}
+.nav2-sub3 i{
+    padding-left: 17%;
+     color: #1C1127;
+    padding-top: 18%;
+}
+
+.nav2-sub3:hover{
+  background-color: white;
+}
+
+.nav2-sub3{
+    position: relative;
+    top: 25%;
+    height: 7vh;
+    width: 6vw;
+    /* border: 1px solid black; */
+    left: 16%;
+    color: black;
+    font-size: 22px;
+}
+
+
+.nav2-sub3::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    left: 30%;
+    top: -50px;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 50%;
+    box-shadow: 35px 35px 0 10px white;
+    pointer-events: none;
+    opacity: 0; 
+   
+}
+
+.nav2-sub3::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    left: 30%;
+    bottom: -50px;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 50%;
+    box-shadow: 35px -35px 0 10px white;
+    pointer-events: none;
+    opacity: 0; 
+    
+}
+
+.nav2-sub3:hover::before,
+.nav2-sub3:hover::after {
+    opacity: 1;
+}
+
+.nav2-sub1{
+    height: 7vh;
+    width: 5vw;
+    /* border: 1px solid black; */
+     position: relative;
+     top: 25%;
+     left: 15%;
+     color: black;
+     font-size: 22px;
+     display: flex;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    overflow: visible;
+}
+.nav2-sub1:hover{
+  background-color: white;
+}
+
+
+.nav2-sub1::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    left: 35%;
+    top: -50px;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 50%;
+    box-shadow: 35px 35px 0 10px white ;
+    pointer-events: none;
+    opacity: 0; 
+   
+}
+
+.nav2-sub1::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    left: 35%;
+    bottom: -50px;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 50%;
+    box-shadow: 35px -35px 0 10px white ;
+    pointer-events: none;
+    opacity: 0; 
+    
+}
+
+.nav2-sub1:hover::before,
+.nav2-sub1:hover::after {
+    opacity: 1;
+}
+
+.nav2-sub2{
+    position: relative;
+    top: 43%;
+    height: 7vh;
+    width: 5vw;
+    /* border: 1px solid black; */
+    left: 15%;
+    color: black;
+    font-size: 22px;
+    transition: all 0.3s ease;
+    display: flex;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    overflow: visible;
+}
+.nav2-sub2:hover{
+  background-color: white;
+}
+
+.nav2-sub2::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    left: 35%;
+    top: -50px;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 50%;
+    box-shadow: 35px 35px 0 10px white ;
+    pointer-events: none;
+    opacity: 0; 
+   
+}
+
+.nav2-sub2::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    left: 35%;
+    bottom: -50px;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border-radius: 50%;
+    box-shadow: 35px -35px 0 10px white ;
+    pointer-events: none;
+    opacity: 0; 
+    
+}
+
+.nav2-sub2:hover::before,
+.nav2-sub2:hover::after {
+    opacity: 1;
+}
+.nav2-profile{
+    height: 10%;
+    width: 10%;
+    border: 1px solid white;
+}

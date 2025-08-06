@@ -1,0 +1,23 @@
+.middle-background {
+  position: absolute;
+  top: 10vh;
+  left: 6vw;
+  height: 90vh;
+  width: 94vw;
+  background-color: red;
+  overflow: auto;
+}
+
+/* .middle-background {
+  position: absolute;
+  top: 10vh;
+  left: 6vw;
+  height: calc(100vh - 10vh); /* Fit rest of the screen 
+  width: 94vw;
+  background-color: white;
+  overflow-y: auto;  /* Enable scroll if content is larger */
+  /* padding-bottom: 20px; Optional space at bottom 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
